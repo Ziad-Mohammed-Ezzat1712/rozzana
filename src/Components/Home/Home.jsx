@@ -12,7 +12,7 @@ import {
   FaTelegramPlane ,
 } from "react-icons/fa";
 import { SiGmail } from "react-icons/si";
-import bgImage from "../../../public/bg.png";
+
 
 export default function Home() {
   return (
