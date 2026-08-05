@@ -34,10 +34,7 @@ export default function Home() {
         />
 
         <h1 className="md:text-4xl text-[#543336] text-2xl font-bold mb-6">مصنع روزانا  </h1>
-        <h1 className="md:text-4xl text-[#543336] text-2xl font-bold mb-6">
-          طرح بجودة عالية وأسعار جملة
-شحن لجميع المحافظات
-        </h1>
+       
 
         <div className="flex flex-col gap-4 w-64 my-4">
    
